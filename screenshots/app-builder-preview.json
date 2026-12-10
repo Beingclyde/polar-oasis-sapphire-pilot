@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Pinza — Delivery at the gate",
+      "hasCanvas": false,
+      "bodyTextLen": 3554,
+      "bodyTextHash": "7e815144b5185c7fcf3d67c85093e18a3c93e9376ff59bc559d05d48e721ca03",
+      "bodyTextPrefix": "Skip to the code desk Unmarked stands are why the driver calls t",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Pinza — Delivery at the gate",
+      "hasCanvas": false,
+      "bodyTextLen": 3466,
+      "bodyTextHash": "6d8e5de7b15c7834fe8fda4e74761f0e9b4c043f5db1abf375d14458508a371e",
+      "bodyTextPrefix": "Skip to the code desk Unmarked stands. One link. USD pricing Sta",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
